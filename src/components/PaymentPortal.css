@@ -1,0 +1,152 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 450px;
+  background: #fff;
+  border-radius: 20px;
+  padding:35px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.3);
+  animation: fadeIn .8s ease;
+}
+
+.logo {
+  width: clamp(70px,18vw,95px);
+  height: clamp(70px,18vw,95px);
+  font-size: clamp(22px,5vw,30px);
+  margin: auto;
+  border-radius: 50%;
+  background: #2563eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: clamp(22px,5vw,30px);
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #2563eb;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.description {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.features {
+  text-align: left;
+  margin-bottom: 25px;
+  background: wheat;
+}
+
+.features div {
+  padding: 10px 0;
+  font-size: 15px;
+  color: #336;
+  font-weight: bold;
+  border-bottom: 1px solid #eee;
+}
+
+.pay-btn {
+  display: flex;
+  justify-content: center;
+  align-items: centrer;
+  width: 100%;
+  padding: 16px;
+  background: #16a34a;
+  color: #fff;
+  text-decoration: none;
+  font-size: clamp(16px,4vw,18px);
+  font-weight: bold;
+  border-radius: 12px;
+  transition: all .3s ease;
+  box-shadow: 0 8px 18px rgba(22,163,74,.3);
+}
+
+.pay-btn:hover {
+  background: #15803d;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 22px rgba(22,163,74,.4);
+}
+
+.pay-btn:active {
+  transform: scale(0.98);
+}
+
+.security {
+  margin-top: 25px;
+  background: wheat;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #777;
+  line-height: 1.7;
+}
+
+.footer strong {
+  color: #111827;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width:768px) {
+  .card {
+    padding: 25px;
+  }
+}
+
+@media (max-width:480px) {
+  .container {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .features div {
+    font-size: 14px;
+  }
+
+  .description {
+    font-size: 12px;
+  }
+
+  .footer {
+    font-size: 12px;
+  }
+}
