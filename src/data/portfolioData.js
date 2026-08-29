@@ -39,7 +39,7 @@ title: "Modern Portfolio",
 description:
 "A responsive developer portfolio designed to present skills, projects and professional services in a clean modern interface.",
 tags: ["HTML", "CSS", "REACT"],
-url: "https://kate-jewelleries-2026-v2.vercel.app/"
+url: "https://okpochini2.github.io/myportfolio2026"
 },
 {
 number: "PROJECT 02",
