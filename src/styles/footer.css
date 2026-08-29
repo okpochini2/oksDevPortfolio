@@ -1,0 +1,20 @@
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  border-top: 1px solid rgba(15, 23, 42, 0.1);
+  color: #596579;
+}
+
+body.dark-mode footer {
+  border-color: rgba(255, 255, 255, 0.09);
+  color: #aeb8c8;
+}
+
+.footer-name {
+  color: #2563eb;
+  font-weight: bold;
+}
